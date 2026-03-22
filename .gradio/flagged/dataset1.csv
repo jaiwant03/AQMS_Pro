@@ -1,0 +1,7 @@
+PM2.5,PM10,NO,NO2,NOx,NH3,CO,SO2,O3,Benzene,Toluene,Xylene,Year,Month,StationId,Season,Predicted AQI Bucket,timestamp
+5,4,8,6,4,2,7,5,6,4,3,4,2025,12,AP005,Winter,"{""label"": null, ""confidences"": null}",2025-12-21 13:11:08.421580
+5,4,8,6,4,2,7,5,6,4,3,4,2025,12,AP005,Monsoon,"{""label"": ""Good"", ""confidences"": null}",2025-12-21 13:11:30.200580
+12,96,45,23,56,47,96,75,45,15,76,45,2025,3,AP001,Winter,"{""label"": null, ""confidences"": null}",2026-01-19 17:52:56.350541
+12,96,45,23,56,47,96,75,45,15,76,45,2025,3,AP001,Winter,"{""label"": null, ""confidences"": null}",2026-01-19 17:53:47.237130
+75,86,92,75,46,59,38,76,81,65,54,63,2026,3,AP001,Winter,"{""label"": ""Good"", ""confidences"": null}",2026-01-19 22:40:35.482680
+75,86,92,75,46,59,38,76,81,65,54,63,2026,3,AP001,Winter,"{""label"": ""Good"", ""confidences"": null}",2026-01-19 22:40:42.034505
